@@ -1,0 +1,49 @@
+name: series
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # Lists only PUBLIC repos tagged `agent-series`, so nothing unreleased ever shows up.
+      - name: Rebuild the series table
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          rows=$(gh api "search/repositories?q=user:${OWNER}+topic:agent-series+is:public&per_page=50" \
+            --jq '.items | sort_by(.name) | .[] | "| [\(.name)](\(.html_url)) | \(.description // "") | \(.language // "") |"')
+          if [ -n "$rows" ]; then
+            block=$(printf '#### The series\n\nSmall, measured pieces of the agent stack. Each works alone and plugs into the next.\n\n| Repo | What it is | Language |\n|---|---|---|\n%s\n\n<sub>Rebuilt daily from my public repos by <a href=".github/workflows/series.yml">a workflow in this repo</a>.</sub>\n' "$rows")
+          else
+            block=""
+          fi
+          BLOCK="$block" python3 - <<'PY'
+          import os, pathlib, re
+          readme = pathlib.Path("README.md")
+          block = os.environ["BLOCK"]
+          readme.write_text(re.sub(
+              r"(<!-- SERIES:START -->\n).*?(<!-- SERIES:END -->)",
+              lambda m: m.group(1) + (block + "\n" if block else "") + m.group(2),
+              readme.read_text(),
+              flags=re.S,
+          ))
+          PY
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qam "Update series table"
+            git push
+          fi
