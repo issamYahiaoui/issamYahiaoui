@@ -3,9 +3,9 @@
 
 I build production AI agents: real-time voice, retrieval, and the evals and observability that keep them honest. Nine years of shipping full-stack platforms in TypeScript and Python, most recently voice agents on LiveKit.
 
-### Now building
+### What I'm working on
 
-A series of small open-source pieces of the agent stack, one milestone every working day through December. Each repo works alone, proves one thing with a measured number, and plugs into the next. A card turns into a link the day its repo goes public.
+Open-source tools for the parts of an agent stack I kept rebuilding at work: replaying LLM traffic in tests, scoring what an agent actually did, memory, voice latency, and observability. Each one does one job, ships with its own benchmarks, and works with the others.
 
 <!-- SERIES:START -->
 <p>
@@ -24,7 +24,7 @@ A series of small open-source pieces of the agent stack, one milestone every wor
 <img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/prompt-cache-lint-light.svg#gh-light-mode-only" width="49%" alt="Thrift: Find what breaks your prompt cache, offline, in CI, and put a price on it." /><img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/prompt-cache-lint-dark.svg#gh-dark-mode-only" width="49%" alt="Thrift: Find what breaks your prompt cache, offline, in CI, and put a price on it." />
 <img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/llm-decide-light.svg#gh-light-mode-only" width="49%" alt="Verdict: Ask a model a typed question and get probabilities, not prose." /><img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/llm-decide-dark.svg#gh-dark-mode-only" width="49%" alt="Verdict: Ask a model a typed question and get probabilities, not prose." />
 <img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/ai-crawl-readiness-light.svg#gh-light-mode-only" width="49%" alt="Open Door: Can AI crawlers and answer engines actually read your site? One binary, one score, with evidence." /><img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/ai-crawl-readiness-dark.svg#gh-dark-mode-only" width="49%" alt="Open Door: Can AI crawlers and answer engines actually read your site? One binary, one score, with evidence." />
-<img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/agent-stack-light.svg#gh-light-mode-only" width="49%" alt="Stack: The whole series running together from one compose file." /><img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/agent-stack-dark.svg#gh-dark-mode-only" width="49%" alt="Stack: The whole series running together from one compose file." />
+<img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/agent-stack-light.svg#gh-light-mode-only" width="49%" alt="Stack: All of the above, wired together and running from one compose file." /><img src="https://raw.githubusercontent.com/issamYahiaoui/issamYahiaoui/main/assets/cards/agent-stack-dark.svg#gh-dark-mode-only" width="49%" alt="Stack: All of the above, wired together and running from one compose file." />
 </p>
 <!-- SERIES:END -->
 

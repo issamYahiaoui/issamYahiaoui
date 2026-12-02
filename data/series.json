@@ -125,7 +125,7 @@
       "repo": "agent-stack",
       "emoji": "🧱",
       "display": "Stack",
-      "pitch": "The whole series running together from one compose file.",
+      "pitch": "All of the above, wired together and running from one compose file.",
       "language": "Compose",
       "wave": 4
     }

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="178" viewBox="0 0 440 178" role="img" aria-label="Stack, agent-stack: The whole series running together from one compose file.">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="178" viewBox="0 0 440 178" role="img" aria-label="Stack, agent-stack: All of the above, wired together and running from one compose file.">
   <rect x="0.5" y="0.5" width="439" height="177" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="22" y="44" font-size="22">🧱</text>
@@ -7,7 +7,7 @@
     <rect x="334" y="24" width="86" height="22" rx="11" fill="none" stroke="#9a6700"/>
     <circle cx="347" cy="35" r="4" fill="#9a6700"/>
     <text x="357" y="39.5" font-size="12" fill="#9a6700">Building</text>
-    <text x="24" y="96" font-size="13.5" fill="#59636e">The whole series running together from one compose file.</text>
+    <text x="24" y="96" font-size="13.5" fill="#59636e">All of the above, wired together and running from one</text><text x="24" y="115" font-size="13.5" fill="#59636e">compose file.</text>
     <text x="24" y="162" font-size="12" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Compose · wave 4</text>
   </g>
 </svg>
