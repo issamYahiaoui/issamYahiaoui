@@ -4,9 +4,9 @@
     <text x="22" y="44" font-size="22">📼</text>
     <text x="56" y="40" font-size="17" font-weight="600" fill="#1f2328">Tape</text>
     <text x="56" y="60" font-size="12" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">llm-replay-proxy</text>
-    <rect x="334" y="24" width="86" height="22" rx="11" fill="none" stroke="#9a6700"/>
-    <circle cx="347" cy="35" r="4" fill="#9a6700"/>
-    <text x="357" y="39.5" font-size="12" fill="#9a6700">Building</text>
+    <rect x="348" y="24" width="72" height="22" rx="11" fill="none" stroke="#1a7f37"/>
+    <circle cx="361" cy="35" r="4" fill="#1a7f37"/>
+    <text x="371" y="39.5" font-size="12" fill="#1a7f37">Public</text>
     <text x="24" y="96" font-size="13.5" fill="#59636e">Record real LLM API traffic once, replay it byte for byte</text><text x="24" y="115" font-size="13.5" fill="#59636e">in tests, in any language.</text>
     <text x="24" y="162" font-size="12" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Go · wave 1</text>
   </g>
