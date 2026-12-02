@@ -32,7 +32,7 @@ def projects(owner: str, groups: list[dict], public: set[str]) -> str:
         for e in group["repos"]:
             name = f"[{e['display']}](https://github.com/{owner}/{e['repo']})" if e["repo"] in public else e["display"]
             soon = "" if e["repo"] in public else " _(soon)_"
-            out.append(f"- {e['emoji']} **{name}** · {e['pitch']} <sub>{e['language']}</sub>{soon}")
+            out.append(f"- {e['emoji']} **{name}** `{e['language']}` · {e['pitch']}{soon}")
         out.append("")
     return "\n".join(out)
 
