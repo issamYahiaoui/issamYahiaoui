@@ -28,12 +28,6 @@ A series of small open-source pieces of the agent stack, one milestone every wor
 </p>
 <!-- SERIES:END -->
 
-### Before this
 
-- **Voice agents in production** at Sarj: real-time agents on LiveKit with streaming STT and TTS, telephony, tool use and fail-safe handoff to humans.
-- **Healthcare RAG** as founding engineer at Actualize: led Razi, a medical assistant built on LLMs and retrieval, and hired the data and engineering team behind it.
-- **Half the notifications, more shifts filled** at ClipboardHealth: a notification system that cut volume by 50% and lifted shift refill from 70% to 90%.
-- **Event-driven platforms** at Omnipresent: a messaging library over SNS, SQS, EventBridge and Lambda, with distributed tracing across services.
-- **A marketplace at 100k+ users** at Rizek: payments, bookings and wallet APIs, and the move from a monolith to services.
 
 <samp>TypeScript · Python · Go · Rust · NestJS · FastAPI · Next.js · LiveKit · OpenTelemetry · Cloudflare · AWS</samp>
