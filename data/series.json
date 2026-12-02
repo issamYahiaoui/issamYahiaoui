@@ -1,133 +1,132 @@
 {
   "owner": "issamYahiaoui",
-  "repos": [
+  "groups": [
     {
-      "repo": "llm-replay-proxy",
-      "emoji": "📼",
-      "display": "Tape",
-      "pitch": "Record real LLM API traffic once, replay it byte for byte in tests, in any language.",
-      "language": "Go",
-      "wave": 1
+      "name": "Testing and evals",
+      "repos": [
+        {
+          "repo": "llm-replay-proxy",
+          "emoji": "📼",
+          "display": "Tape",
+          "pitch": "Record real LLM API traffic once, replay it byte for byte in tests, in any language.",
+          "language": "Go"
+        },
+        {
+          "repo": "agent-trajectory-evals",
+          "emoji": "👣",
+          "display": "Trail",
+          "pitch": "pytest assertions for what an agent did, not just what it said, with the score change posted on every pull request.",
+          "language": "Python"
+        },
+        {
+          "repo": "voice-agent-evals",
+          "emoji": "📞",
+          "display": "Caller",
+          "pitch": "Regression tests for voice agents with pre-recorded callers, so the same call is placed the same way every time.",
+          "language": "Python"
+        },
+        {
+          "repo": "rag-pr-gate",
+          "emoji": "🚧",
+          "display": "Gatekeeper",
+          "pitch": "A RAG service where no retrieval change merges without its effect on recall and citation correctness showing up on the pull request.",
+          "language": "Python · Next.js"
+        },
+        {
+          "repo": "agent-harness-shootout",
+          "emoji": "🤺",
+          "display": "Shootout",
+          "pitch": "The same ten agent tasks run through five harnesses, with trajectories, tokens, latency and success side by side.",
+          "language": "Python · Next.js"
+        },
+        {
+          "repo": "callsift",
+          "emoji": "🎧",
+          "display": "Callsift",
+          "pitch": "Classify call recordings into a strict QA schema using several engines fused by deterministic rules, with reproducible evals.",
+          "language": "TypeScript · Python"
+        }
+      ]
     },
     {
-      "repo": "tool-once",
-      "emoji": "🧰",
-      "display": "Once",
-      "pitch": "Define an agent tool once in TypeScript; use it in every SDK and over MCP.",
-      "language": "TypeScript",
-      "wave": 1
+      "name": "Agent building blocks",
+      "repos": [
+        {
+          "repo": "tool-once",
+          "emoji": "🧰",
+          "display": "Once",
+          "pitch": "Define an agent tool once in TypeScript; use it in every SDK and over MCP.",
+          "language": "TypeScript"
+        },
+        {
+          "repo": "agent-memory-ledger",
+          "emoji": "📒",
+          "display": "Ledger",
+          "pitch": "A memory service for agents where every write records why it happened and every recall shows its score.",
+          "language": "NestJS · Next.js"
+        },
+        {
+          "repo": "agent-tool-confirm",
+          "emoji": "✍️",
+          "display": "Countersign",
+          "pitch": "Human approval for destructive agent tool calls, as a small library: the model cannot change the arguments between preview and execution.",
+          "language": "TypeScript · Python"
+        },
+        {
+          "repo": "llm-context-fit",
+          "emoji": "✂️",
+          "display": "Tailor",
+          "pitch": "Fit a conversation into a token budget without breaking it: tool results are cut by whole records, stay valid JSON, and say how much was removed.",
+          "language": "Rust"
+        },
+        {
+          "repo": "llm-decide",
+          "emoji": "⚖️",
+          "display": "Verdict",
+          "pitch": "Ask a model a typed question and get probabilities, not prose.",
+          "language": "Python"
+        },
+        {
+          "repo": "agent-stack",
+          "emoji": "🧱",
+          "display": "Stack",
+          "pitch": "All of the above, wired together and running from one compose file.",
+          "language": "Compose"
+        }
+      ]
     },
     {
-      "repo": "agent-harness-shootout",
-      "emoji": "🤺",
-      "display": "Shootout",
-      "pitch": "The same ten agent tasks run through five harnesses, with trajectories, tokens, latency and success side by side.",
-      "language": "Python · Next.js",
-      "wave": 1
-    },
-    {
-      "repo": "agent-trajectory-evals",
-      "emoji": "👣",
-      "display": "Trail",
-      "pitch": "pytest assertions for what an agent did, not just what it said, with the score change posted on every pull request.",
-      "language": "Python",
-      "wave": 1
-    },
-    {
-      "repo": "agent-memory-ledger",
-      "emoji": "📒",
-      "display": "Ledger",
-      "pitch": "A memory service for agents where every write records why it happened and every recall shows its score.",
-      "language": "NestJS · Next.js",
-      "wave": 1
-    },
-    {
-      "repo": "callsift",
-      "emoji": "🎧",
-      "display": "Callsift",
-      "pitch": "Classify call recordings into a strict QA schema using several engines fused by deterministic rules, with reproducible evals.",
-      "language": "TypeScript · Python",
-      "wave": 1
-    },
-    {
-      "repo": "rag-pr-gate",
-      "emoji": "🚧",
-      "display": "Gatekeeper",
-      "pitch": "A RAG service where no retrieval change merges without its effect on recall and citation correctness showing up on the pull request.",
-      "language": "Python · Next.js",
-      "wave": 2
-    },
-    {
-      "repo": "agent-tool-confirm",
-      "emoji": "✍️",
-      "display": "Countersign",
-      "pitch": "Human approval for destructive agent tool calls, as a small library: the model cannot change the arguments between preview and execution.",
-      "language": "TypeScript · Python",
-      "wave": 2
-    },
-    {
-      "repo": "voice-latency-bench",
-      "emoji": "⏱️",
-      "display": "Stopwatch",
-      "pitch": "How much latency does your voice agent framework add, and how do Arabic and English compare?",
-      "language": "Python · Next.js",
-      "wave": 2
-    },
-    {
-      "repo": "voice-agent-evals",
-      "emoji": "📞",
-      "display": "Caller",
-      "pitch": "Regression tests for voice agents with pre-recorded callers, so the same call is placed the same way every time.",
-      "language": "Python",
-      "wave": 2
-    },
-    {
-      "repo": "agent-observability-grafana",
-      "emoji": "🔦",
-      "display": "Beacon",
-      "pitch": "One Grafana stack for agents on any SDK: telemetry normalised to the OpenTelemetry GenAI conventions, with dashboards on top.",
-      "language": "OTel · Grafana",
-      "wave": 2
-    },
-    {
-      "repo": "llm-context-fit",
-      "emoji": "✂️",
-      "display": "Tailor",
-      "pitch": "Fit a conversation into a token budget without breaking it: tool results are cut by whole records, stay valid JSON, and say how much was removed.",
-      "language": "Rust",
-      "wave": 3
-    },
-    {
-      "repo": "prompt-cache-lint",
-      "emoji": "🧹",
-      "display": "Thrift",
-      "pitch": "Find what breaks your prompt cache, offline, in CI, and put a price on it.",
-      "language": "Rust",
-      "wave": 3
-    },
-    {
-      "repo": "llm-decide",
-      "emoji": "⚖️",
-      "display": "Verdict",
-      "pitch": "Ask a model a typed question and get probabilities, not prose.",
-      "language": "Python",
-      "wave": 3
-    },
-    {
-      "repo": "ai-crawl-readiness",
-      "emoji": "🚪",
-      "display": "Open Door",
-      "pitch": "Can AI crawlers and answer engines actually read your site? One binary, one score, with evidence.",
-      "language": "Go",
-      "wave": 3
-    },
-    {
-      "repo": "agent-stack",
-      "emoji": "🧱",
-      "display": "Stack",
-      "pitch": "All of the above, wired together and running from one compose file.",
-      "language": "Compose",
-      "wave": 4
+      "name": "Performance and observability",
+      "repos": [
+        {
+          "repo": "voice-latency-bench",
+          "emoji": "⏱️",
+          "display": "Stopwatch",
+          "pitch": "How much latency does your voice agent framework add, and how do Arabic and English compare?",
+          "language": "Python · Next.js"
+        },
+        {
+          "repo": "agent-observability-grafana",
+          "emoji": "🔦",
+          "display": "Beacon",
+          "pitch": "One Grafana stack for agents on any SDK: telemetry normalised to the OpenTelemetry GenAI conventions, with dashboards on top.",
+          "language": "OTel · Grafana"
+        },
+        {
+          "repo": "prompt-cache-lint",
+          "emoji": "🧹",
+          "display": "Thrift",
+          "pitch": "Find what breaks your prompt cache, offline, in CI, and put a price on it.",
+          "language": "Rust"
+        },
+        {
+          "repo": "ai-crawl-readiness",
+          "emoji": "🚪",
+          "display": "Open Door",
+          "pitch": "Can AI crawlers and answer engines actually read your site? One binary, one score, with evidence.",
+          "language": "Go"
+        }
+      ]
     }
   ]
 }
