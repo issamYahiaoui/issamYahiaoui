@@ -23,7 +23,7 @@ def render(t: dict) -> str:
         f'<circle class="node" style="animation-delay:{i * 0.4:.1f}s" cx="{x}" cy="{y}" r="10"/>'
         for i, (x, y) in enumerate(NODES)
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Issam Yahiaoui. AI agents, real-time voice, evals.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Issam Y. — AI agents, real-time voice, evals.">
   <style>
     .bar {{ fill: {t['accent']}; transform-box: fill-box; transform-origin: center; animation: talk 1.4s ease-in-out infinite; }}
     .edge {{ fill: none; stroke: {t['accent']}; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 6 8; animation: flow 1.2s linear infinite; }}
@@ -34,7 +34,7 @@ def render(t: dict) -> str:
     @media (prefers-reduced-motion: reduce) {{ .bar, .edge, .node {{ animation: none; }} }}
   </style>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="64" y="146" font-size="60" font-weight="600" fill="{t['title']}" letter-spacing="-1">Issam Yahiaoui</text>
+    <text x="64" y="146" font-size="60" font-weight="600" fill="{t['title']}" letter-spacing="-1">Issam Y.</text>
     <text x="66" y="198" font-size="26" fill="{t['sub']}">AI agents · real-time voice · evals</text>
     <text x="66" y="236" font-size="18" fill="{t['sub']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">senior software engineer · 9+ years · UAE</text>
   </g>
