@@ -41,12 +41,12 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 ### Recent releases
 
 <!-- RELEASES:START -->
-- [Tape v0.5.0](https://github.com/issamYahiaoui/llm-replay-proxy/releases/tag/v0.5.0) · Dec 3, 2026
-- [Gatekeeper v0.2.0](https://github.com/issamYahiaoui/rag-pr-gate/releases/tag/v0.2.0) · Dec 3, 2026
-- [Once v0.3.0](https://github.com/issamYahiaoui/tool-once/releases/tag/v0.3.0) · Dec 3, 2026
-- [Stack v0.4.0](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.4.0) · Dec 3, 2026
-- [Countersign v0.5.0](https://github.com/issamYahiaoui/agent-tool-confirm/releases/tag/v0.5.0) · Dec 3, 2026
-- [Shootout v0.4.2](https://github.com/issamYahiaoui/agent-harness-shootout/releases/tag/v0.4.2) · Dec 3, 2026
+- [Tailor v0.3.0](https://github.com/issamYahiaoui/llm-context-fit/releases/tag/v0.3.0) · Dec 3, 2026
+- [Stack v0.6.0](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.6.0) · Dec 3, 2026
+- [Caller v0.4.0](https://github.com/issamYahiaoui/voice-agent-evals/releases/tag/v0.4.0) · Dec 3, 2026
+- [Shootout v0.5.0](https://github.com/issamYahiaoui/agent-harness-shootout/releases/tag/v0.5.0) · Dec 3, 2026
+- [Gatekeeper v0.2.1](https://github.com/issamYahiaoui/rag-pr-gate/releases/tag/v0.2.1) · Dec 3, 2026
+- [Ledger v0.3.0](https://github.com/issamYahiaoui/agent-memory-ledger/releases/tag/v0.3.0) · Dec 3, 2026
 <!-- RELEASES:END -->
 
 <samp>TypeScript · Python · Go · Rust · NestJS · FastAPI · Next.js · LiveKit · OpenTelemetry · Cloudflare · AWS</samp>
