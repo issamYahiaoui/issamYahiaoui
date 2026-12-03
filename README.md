@@ -2,6 +2,8 @@
 
 Right now I'm open-sourcing small tools for the parts of an agent stack I kept rebuilding. Each one does one job, ships with its own benchmarks, and works with the others.
 
+**[Browse them all and try them in your browser →](https://agent-stack.mr-issam-yahiaoui.workers.dev)**
+
 ### Projects
 
 <!-- PROJECTS:START -->
