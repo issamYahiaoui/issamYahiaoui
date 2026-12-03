@@ -4,6 +4,11 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 
 **[Browse them all and try them in your browser →](https://agent-stack.mr-issam-yahiaoui.workers.dev)**
 
+<a href="https://agent-stack.mr-issam-yahiaoui.workers.dev"><picture>
+<source media="(prefers-color-scheme: light)" srcset="assets/index-light.gif">
+<img src="assets/index-dark.gif" alt="The index page: a map of how the open-source agent tools connect, grouped into Build, Test, Voice and Run" width="100%">
+</picture></a>
+
 ### Projects
 
 <!-- PROJECTS:START -->
