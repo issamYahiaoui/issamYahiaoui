@@ -36,12 +36,12 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 ### Recent releases
 
 <!-- RELEASES:START -->
-- [Ledger v0.2.0](https://github.com/issamYahiaoui/agent-memory-ledger/releases/tag/v0.2.0) · Dec 2, 2026
-- [Stack v0.1.3](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.1.3) · Dec 2, 2026
-- [Callsift v0.2.0](https://github.com/issamYahiaoui/callsift/releases/tag/v0.2.0) · Dec 2, 2026
-- [Once v0.1.2](https://github.com/issamYahiaoui/tool-once/releases/tag/v0.1.2) · Dec 2, 2026
-- [Gatekeeper v0.1.1](https://github.com/issamYahiaoui/rag-pr-gate/releases/tag/v0.1.1) · Dec 2, 2026
-- [Verdict v0.2.0](https://github.com/issamYahiaoui/llm-decide/releases/tag/v0.2.0) · Dec 2, 2026
+- [Shootout v0.4.1](https://github.com/issamYahiaoui/agent-harness-shootout/releases/tag/v0.4.1) · Dec 3, 2026
+- [Stack v0.2.0](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.2.0) · Dec 3, 2026
+- [Stopwatch v0.2.0](https://github.com/issamYahiaoui/voice-latency-bench/releases/tag/v0.2.0) · Dec 3, 2026
+- [Callsift v0.3.0](https://github.com/issamYahiaoui/callsift/releases/tag/v0.3.0) · Dec 3, 2026
+- [Countersign v0.4.0](https://github.com/issamYahiaoui/agent-tool-confirm/releases/tag/v0.4.0) · Dec 3, 2026
+- [Tape v0.4.0](https://github.com/issamYahiaoui/llm-replay-proxy/releases/tag/v0.4.0) · Dec 3, 2026
 <!-- RELEASES:END -->
 
 <samp>TypeScript · Python · Go · Rust · NestJS · FastAPI · Next.js · LiveKit · OpenTelemetry · Cloudflare · AWS</samp>
