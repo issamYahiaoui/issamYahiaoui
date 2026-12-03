@@ -34,12 +34,12 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 ### Recent releases
 
 <!-- RELEASES:START -->
+- [Ledger v0.2.0](https://github.com/issamYahiaoui/agent-memory-ledger/releases/tag/v0.2.0) · Dec 2, 2026
 - [Stack v0.1.3](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.1.3) · Dec 2, 2026
 - [Callsift v0.2.0](https://github.com/issamYahiaoui/callsift/releases/tag/v0.2.0) · Dec 2, 2026
 - [Once v0.1.2](https://github.com/issamYahiaoui/tool-once/releases/tag/v0.1.2) · Dec 2, 2026
 - [Gatekeeper v0.1.1](https://github.com/issamYahiaoui/rag-pr-gate/releases/tag/v0.1.1) · Dec 2, 2026
 - [Verdict v0.2.0](https://github.com/issamYahiaoui/llm-decide/releases/tag/v0.2.0) · Dec 2, 2026
-- [Thrift v0.2.0](https://github.com/issamYahiaoui/prompt-cache-lint/releases/tag/v0.2.0) · Dec 2, 2026
 <!-- RELEASES:END -->
 
 <samp>TypeScript · Python · Go · Rust · NestJS · FastAPI · Next.js · LiveKit · OpenTelemetry · Cloudflare · AWS</samp>
