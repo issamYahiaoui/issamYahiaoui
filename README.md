@@ -41,12 +41,12 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 ### Recent releases
 
 <!-- RELEASES:START -->
-- [Stack v0.12.0](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.12.0) · Dec 7, 2026
-- [Open Door v0.4.0](https://github.com/issamYahiaoui/ai-crawl-readiness/releases/tag/v0.4.0) · Dec 7, 2026
-- [Thrift v0.4.1](https://github.com/issamYahiaoui/prompt-cache-lint/releases/tag/v0.4.1) · Dec 7, 2026
-- [Verdict v0.5.0](https://github.com/issamYahiaoui/llm-decide/releases/tag/v0.5.0) · Dec 7, 2026
-- [Tailor v0.6.0](https://github.com/issamYahiaoui/llm-context-fit/releases/tag/v0.6.0) · Dec 7, 2026
-- [Caller v0.7.0](https://github.com/issamYahiaoui/voice-agent-evals/releases/tag/v0.7.0) · Dec 7, 2026
+- [Open Door v0.5.0](https://github.com/issamYahiaoui/ai-crawl-readiness/releases/tag/v0.5.0) · Dec 8, 2026
+- [Verdict v0.6.0](https://github.com/issamYahiaoui/llm-decide/releases/tag/v0.6.0) · Dec 8, 2026
+- [Thrift v0.5.0](https://github.com/issamYahiaoui/prompt-cache-lint/releases/tag/v0.5.0) · Dec 8, 2026
+- [Tailor v0.7.0](https://github.com/issamYahiaoui/llm-context-fit/releases/tag/v0.7.0) · Dec 8, 2026
+- [Beacon v0.4.0](https://github.com/issamYahiaoui/agent-observability-grafana/releases/tag/v0.4.0) · Dec 8, 2026
+- [Caller v0.8.0](https://github.com/issamYahiaoui/voice-agent-evals/releases/tag/v0.8.0) · Dec 8, 2026
 <!-- RELEASES:END -->
 
 <samp>TypeScript · Python · Go · Rust · NestJS · FastAPI · Next.js · LiveKit · OpenTelemetry · Cloudflare · AWS</samp>
