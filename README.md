@@ -41,12 +41,12 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 ### Recent releases
 
 <!-- RELEASES:START -->
+- [Stopwatch v0.10.0](https://github.com/issamYahiaoui/voice-latency-bench/releases/tag/v0.10.0) · Dec 13, 2026
 - [Stack v0.15.0](https://github.com/issamYahiaoui/agent-stack/releases/tag/v0.15.0) · Dec 11, 2026
 - [Open Door v0.8.0](https://github.com/issamYahiaoui/ai-crawl-readiness/releases/tag/v0.8.0) · Dec 11, 2026
 - [Verdict v0.9.0](https://github.com/issamYahiaoui/llm-decide/releases/tag/v0.9.0) · Dec 11, 2026
 - [Thrift v0.8.0](https://github.com/issamYahiaoui/prompt-cache-lint/releases/tag/v0.8.0) · Dec 11, 2026
 - [Tailor v0.10.0](https://github.com/issamYahiaoui/llm-context-fit/releases/tag/v0.10.0) · Dec 11, 2026
-- [Beacon v0.7.0](https://github.com/issamYahiaoui/agent-observability-grafana/releases/tag/v0.7.0) · Dec 11, 2026
 <!-- RELEASES:END -->
 
 <samp>TypeScript · Python · Go · Rust · NestJS · FastAPI · Next.js · LiveKit · OpenTelemetry · Cloudflare · AWS</samp>
