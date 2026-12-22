@@ -41,9 +41,9 @@ Right now I'm open-sourcing small tools for the parts of an agent stack I kept r
 ### Recent releases
 
 <!-- RELEASES:START -->
+- [Thrift v0.12.0](https://github.com/issamYahiaoui/prompt-cache-lint/releases/tag/v0.12.0) · Dec 22, 2026
 - [Beacon v0.14.1](https://github.com/issamYahiaoui/agent-observability-grafana/releases/tag/v0.14.1) · Dec 19, 2026
 - [Open Door v0.13.0](https://github.com/issamYahiaoui/ai-crawl-readiness/releases/tag/v0.13.0) · Dec 19, 2026
-- [Thrift v0.11.2](https://github.com/issamYahiaoui/prompt-cache-lint/releases/tag/v0.11.2) · Dec 18, 2026
 - [Gatekeeper v0.11.0](https://github.com/issamYahiaoui/rag-pr-gate/releases/tag/v0.11.0) · Dec 18, 2026
 - [Callsift v0.12.0](https://github.com/issamYahiaoui/callsift/releases/tag/v0.12.0) · Dec 18, 2026
 - [Tape v0.14.0](https://github.com/issamYahiaoui/llm-replay-proxy/releases/tag/v0.14.0) · Dec 18, 2026
