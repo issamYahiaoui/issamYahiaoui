@@ -1,4 +1,4 @@
-**Senior software engineer in the UAE.** I build production AI agents: real-time voice, retrieval, and the evals and observability that keep them honest. Nine years of shipping full-stack platforms in TypeScript and Python, lately voice agents on LiveKit.
+**Senior software engineer** I build production AI agents: real-time voice, retrieval, and the evals and observability that keep them honest. Nine years of shipping full-stack platforms in TypeScript and Python, lately voice agents on LiveKit.
 
 Right now I'm open-sourcing small tools for the parts of an agent stack I kept rebuilding. Each one does one job, ships with its own benchmarks, and works with the others.
 
